@@ -44,7 +44,7 @@
     "dotenv": "16.0.3",
     "google-auth-library": "8.5.1",
     "handlebars": "4.7.7",
-    "koa": "2.13.4",
+    "koa": "3.3.1",
     "koa-bodyparser": "4.3.0",
     "koa-compose": "4.1.0",
     "koa-helmet": "6.1.0",
