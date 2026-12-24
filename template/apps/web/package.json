@@ -28,7 +28,7 @@
     "@tanstack/react-table": "8.11.8",
     "app-constants": "workspace:*",
     "app-types": "workspace:*",
-    "axios": "1.6.7",
+    "axios": "1.22.0",
     "clsx": "2.1.0",
     "dayjs": "1.11.10",
     "dotenv-flow": "4.1.0",
